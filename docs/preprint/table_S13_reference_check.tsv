@@ -1,0 +1,122 @@
+reference	doi	pmid	used_in	check	result
+Al-Mesitef et al. 2026 Redox Biol	10.1016/j.redox.2026.104038	41604938	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Aschrafi et al. 2008 J Neurosci	10.1523/JNEUROSCI.3338-08.2008	19020050	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Aschrafi et al. 2012 Cell Mol Life Sci	10.1007/s00018-012-1064-8	22773120	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Azzalin et al. 2007 Science	10.1126/science.1147182	17916692	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Bayazit et al. 2022 Cell Rep	10.1016/j.celrep.2022.111069	35830789	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Bergeron et al. 2023 Nucleic Acids Res (snoDB 2.0)	10.1093/nar/gkac835	36165892	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Bodzioch et al. 2009 Genomics	10.1016/j.ygeno.2009.05.006	19477263	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Bujisic et al. 2025 Nat Commun	10.1038/s41467-025-56351-6	39952919	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Büscher et al. 2022 RNA	10.1261/rna.079129.122	35210358	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Carrer et al. 2012 PNAS	10.1073/pnas.1207605109	22949648	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Chan et al. 2009 Cell Metab	10.1016/j.cmet.2009.08.015	19808020	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Chen et al. 2010 Oncogene	10.1038/onc.2010.193	20498629	Table 1	PubMed DOI search and abstract (30 Nov 2026)	abstract calls ISCU and COX10 'potential targets'; wording kept
+Chen et al. 2024 Nature	10.1038/s41586-024-07773-7	38991538	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Cheng et al. 2018 Cell Rep	10.1016/j.celrep.2018.08.003	30184494	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Chu et al. 2019 Nat Commun	10.1038/s41467-019-12816-z	31653868	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Das et al. 2012 Circ Res	10.1161/CIRCRESAHA.112.267732	22518031	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+De Biase et al. 2009 PLoS One	10.1371/journal.pone.0007914	19956589	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Dennerlein et al. 2021 eLife	10.7554/eLife.68213	34969438	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Dong et al. 2017 Epigenetics Chromatin (review)	10.1186/s13072-017-0149-x	28835257	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Dávalos et al. 2011 PNAS	10.1073/pnas.1102281108	21576456	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Elliott et al. 2025 bioRxiv (preprint, not peer reviewed)	10.1101/2025.07.23.666475	none (bioRxiv)	Table 1, Table S11	bioRxiv API (30 Nov 2026)	bioRxiv preprint, checked with the bioRxiv API (abstract); not peer reviewed; no journal version listed
+Elsaid et al. 2017 Ann Neurol	10.1002/ana.24826	27863452	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Ender et al. 2008 Mol Cell	10.1016/j.molcel.2008.10.017	19026782	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Entelis et al. 2001 J Biol Chem	10.1074/jbc.M103906200	11551911	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Fan et al. 2019 Cancer Res	10.1158/0008-5472.CAN-18-2505	30659020	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Fazal et al. 2019 Cell	10.1016/j.cell.2019.05.027	31230715	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract does not state the negative result for nuclear RNAs in the matrix; cited only through the localisation table, claim marked as not re-checked
+Feng et al. 2023 PNAS	10.1073/pnas.2221109120	36812203	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Ge et al. 2021 J Clin Invest	10.1172/JCI152911	34591791	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Gibbons et al. 2014 Nat Commun	10.1038/ncomms5850	25209200	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Hansen et al. 2016 Nat Commun	10.1038/ncomms11538	27173734	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Hasler et al. 2020 Mol Cell	10.1016/j.molcel.2020.01.001	32017898	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+He et al. 2011 Science	10.1126/science.1200587	21474760	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Horos et al. 2019 Cell	10.1016/j.cell.2019.01.030	30773316	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Huang et al. 2011 Dev Cell	10.1016/j.devcel.2011.01.004	21397848	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Huang et al. 2021 Cell Metab	10.1016/j.cmet.2020.12.008	33406399	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Huang et al. 2026 Nat Commun	10.1038/s41467-026-78378-z	43009489	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Indrieri et al. 2019 EMBO Mol Med	10.15252/emmm.201708734	30979712	Table 1	PubMed DOI search and abstract (30 Nov 2026)	abstract supports regulation of mitochondrial biogenesis genes; the four target names come from the curated table (full text, not re-read here)
+Izumi et al. 2016 Cell	10.1016/j.cell.2016.01.008	26919431	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Jagannathan et al. 2015 Circ Cardiovasc Genet	10.1161/CIRCGENETICS.115.001067	26377859	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Jeandard et al. 2019 Cells (review)	10.3390/cells8030286	30917553	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	review used for the controversy, not as primary evidence
+Jenkinson et al. 2016 Nat Genet	10.1038/ng.3661	27571260	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Kaewsapsak et al. 2017 eLife	10.7554/eLife.29224	29239719	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; same remark as Fazal 2019
+Kaida et al. 2010 Nature	10.1038/nature09479	20881964	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Kerur et al. 2018 Nat Med	10.1038/nm.4450	29176737	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Kim et al. 2010 Nature	10.1038/nature09033	20393465	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Kim et al. 2018 Mol Cell	10.1016/j.molcel.2018.07.029	30174290	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Kowalski & Krude 2015 Int J Biochem Cell Biol (review)	10.1016/j.biocel.2015.07.003	26159929	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Lee et al. 2009 Genes Dev	10.1101/gad.1837609	19933153	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Lee et al. 2011 RNA	10.1261/rna.2701111	21518807	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Lee et al. 2016 J Clin Invest	10.1172/JCI88069	27820699	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Lee et al. 2021 Nat Commun	10.1038/s41467-021-22397-5	33837217	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Leucci et al. 2016 Nature	10.1038/nature17161	27008969	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Li et al. 2016 Circulation	10.1161/CIRCULATIONAHA.116.023926	27542393	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Liang et al. 2026 Acta Biochim Biophys Sin	10.3724/abbs.2026079	42178286	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Liu et al. 2016 EMBO Mol Med	10.15252/emmm.201606372	27506764	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Logotheti et al. 2020 Theranostics	10.7150/thno.44176	32863950	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Long et al. 2013 Free Radic Biol Med	10.1016/j.freeradbiomed.2013.07.009	23867156	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Long et al. 2016 J Clin Invest	10.1172/JCI87927	27760051	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Makarewich et al. 2018 Cell Rep	10.1016/j.celrep.2018.05.058	29949755	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Meng et al. 2023 EMBO Rep	10.15252/embr.202256282	37009826	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Mercer et al. 2011 Cell	10.1016/j.cell.2011.06.051	21854988	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Meseguer et al. 2015 Hum Mol Genet	10.1093/hmg/ddu427	25149473	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Michel et al. 2011 Cell Metab	10.1016/j.cmet.2011.04.009	21723502	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract reports metabolic and oxidative stress but not mitochondria; not used as support for a mitochondrial link (Lee 2016 used instead)
+Nah et al. 2025 Mol Cell	10.1016/j.molcel.2025.05.033	40578345	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Nassour et al. 2023 Nature	10.1038/s41586-023-05710-8	36755096	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Noh et al. 2016 Genes Dev	10.1101/gad.276022.115	27198227	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Parrott & Mathews 2007 Nucleic Acids Res	10.1093/nar/gkm668	17855395	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Persson et al. 2009 Nat Cell Biol	10.1038/ncb1972	19749744	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Poliseno et al. 2010 Nature	10.1038/nature09144	20577206	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Rathore et al. 2018 Biochemistry	10.1021/acs.biochem.8b00726	30215512	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Rocha et al. 2024 J Mol Biol	10.1016/j.jmb.2024.168559	38580077	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Rorbach et al. 2016 PNAS	10.1073/pnas.1609338113	27729525	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Rubio et al. 2008 PNAS	10.1073/pnas.0804283105	18587046	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Ruby et al. 2007 Nature	10.1038/nature05983	17589500	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Sahin et al. 2011 Nature	10.1038/nature09787	21307849	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	supports a telomere-p53-PGC axis in Terc/Tert null mice; not an RNA-specific mechanism
+Sahoo et al. 2008 Nat Genet	10.1038/ng.158	18500341	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Salehi-Ashtiani et al. 2006 Science	10.1126/science.1129308	16990549	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Samandi et al. 2017 eLife	10.7554/eLife.27860	29083303	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Sang et al. 2021 Nat Metab	10.1038/s42255-020-00325-z	33398195	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Scheele et al. 2007 BMC Genomics	10.1186/1471-2164-8-74	17362513	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Shiromoto et al. 2013 RNA	10.1261/rna.038521.113	23611983	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Sirey et al. 2019 eLife	10.7554/eLife.45051	31045494	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Sletten et al. 2021 Nat Commun	10.1038/s41467-021-25457-y	34471131	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Smirnov et al. 2011 Genes Dev	10.1101/gad.624711	21685364	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Sosińska-Zawierucha et al. 2018 Biochem J	10.1042/BCJ20180239	30072491	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Soutschek et al. 2026 Nat Commun	10.1038/s41467-026-74753-y	42409844	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Sripada et al. 2017 J Mol Med	10.1007/s00109-017-1517-5	28220193	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Stein et al. 2018 Cell Rep	10.1016/j.celrep.2018.06.002	29949756	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Telonis et al. 2014 Front Genet	10.3389/fgene.2014.00344	25339973	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Ting et al. 2011 Science	10.1126/science.1200801	21233348	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Uggenti et al. 2020 Nat Genet	10.1038/s41588-020-00737-3	33230297	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Vendramin et al. 2018 Nat Struct Mol Biol	10.1038/s41594-018-0143-4	30374086	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Vulliamy et al. 2001 Nature	10.1038/35096585	11574891	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Wang et al. 2010 Cell	10.1016/j.cell.2010.06.035	20691904	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Wang et al. 2011 Nat Med	10.1038/nm.2282	21186368	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Wang et al. 2012 Nat Commun	10.1038/ncomms1770	22510686	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Wang et al. 2018 Nat Cell Biol	10.1038/s41556-018-0204-2	30250064	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Watanabe et al. 2011 Dev Cell	10.1016/j.devcel.2011.01.005	21397847	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Wilusz et al. 2008 Cell	10.1016/j.cell.2008.10.012	19041754	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Wu et al. 2016 Mol Cell	10.1016/j.molcel.2016.10.007	27871485	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Xie et al. 2022 Cancer Res	10.1158/0008-5472.CAN-21-3910	35544764	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Yamamoto et al. 2012 Am J Physiol Endocrinol Metab	10.1152/ajpendo.00097.2012	23047984	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Yamasaki et al. 2009 J Cell Biol	10.1083/jcb.200811106	19332886	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Yan et al. 2019 Cell Death Dis	10.1038/s41419-019-1734-7	31235686	Table 1	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Zhang et al. 2013 Mol Cell	10.1016/j.molcel.2013.08.017	24035497	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Zhang et al. 2014 Cell	10.1016/j.cell.2014.05.047	25083871	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Zhang et al. 2020 Nat Commun	10.1038/s41467-020-14999-2	32161263	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Zhao et al. 2020 Cell	10.1016/j.cell.2020.08.009	32931733	text or not used	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract describes a mitochondria-located circRNA; genomic origin (nuclear or mtDNA) not stated, so SCAR was not retained
+Zhao et al. 2021 Mol Ther Nucleic Acids	10.1016/j.omtn.2020.09.040	33425485	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Zheng et al. 2022 Mol Ther	10.1016/j.ymthe.2022.06.016	35791879	Table 1, Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Özata et al. 2020 Nat Ecol Evol	10.1038/s41559-019-1065-1	31900453	Table S11	PubMed DOI search and abstract (30 Nov 2026)	exists; abstract supports the stated claim
+Barrey et al. 2011 PLoS One	10.1371/journal.pone.0020220		not used	none in this pass	mitochondrial miRNA localisation (localisation table); not re-verified; not used
+Bandiera et al. 2011 PLoS One	10.1371/journal.pone.0020746		not used	none in this pass	mitochondrial miRNA lists; not re-verified; not used
+Silver et al. 2024 FASEB J	10.1096/fj.202401618R		not used	none in this pass	mitochondrial miRNA lists (rat); not re-verified; not used
+Taylor et al. 2024 Am J Physiol Cell Physiol	10.1152/ajpcell.00648.2023		not used	none in this pass	mitochondrial lncRNAs (heart); not re-verified; not used
+Zhao et al. 2019 Am J Cancer Res	PMID 31218107 (no DOI)		not used	none in this pass	MALAT1 imaging; not re-verified; not used
+Puranam & Attardi 2001 Mol Cell Biol	10.1128/MCB.21.2.548-561.2001		not used	none in this pass	RMRP/RPPH1 in purified mitochondria; not re-verified; not used
+Magalhães et al. 1998 Mol Biol Cell	10.1091/mbc.9.9.2375		not used	none in this pass	5S rRNA in mitochondria; not re-verified; not used
+Vedrenne et al. 2012 Am J Hum Genet	10.1016/j.ajhg.2012.09.001		not used	none in this pass	5S/MRP import in PNPT1 fibroblasts; not re-verified; not used
+Chang & Clayton 1987 Science; Kiss & Filipowicz 1992 Cell; Holzmann et al. 2008 Cell; Rossmanith & Potuschak 2001 Mol Cell Biol	see localisation table		not used	none in this pass	historical evidence and counter-evidence for RMRP/RPPH1; not re-verified; cited only through the review Jeandard 2019
+Kong et al. 2000 RNA; Kickhoefer et al. 2002 J Biol Chem; Nguyen et al. 2001 Nature; Yik et al. 2003 Mol Cell; Beucher et al. 2022 Nat Cell Biol	see cibles_curees.tsv		not used	none in this pass	partners that are not mitochondrial (vault, 7SK, HNF1A); not used
