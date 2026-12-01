@@ -323,7 +323,7 @@ def cmd_extraire(a):
 def main():
     p = argparse.ArgumentParser(description=__doc__.split("\n\n")[0],
                                 formatter_class=argparse.RawDescriptionHelpFormatter)
-    sub = p.add_subparsers(dest="cmd", required=True)
+    sub = p.add_subparsers(dest="cmd")     # required=True : Python >= 3.7 seulement
     s = sub.add_parser("liste")
     s.add_argument("--meta", default=META)
     s = sub.add_parser("fetch")
@@ -343,6 +343,8 @@ def main():
     s.add_argument("--resume-tete", default="", help="gtex_summary.csv de gtex_eqtl.py (rappel des médianes)")
     s.add_argument("--out", required=True)
     a = p.parse_args()
+    if not a.cmd:
+        p.error("sous-commande requise : liste, fetch, extraire ou distances")
     {"liste": cmd_liste, "fetch": cmd_fetch, "extraire": cmd_extraire, "distances": cmd_distances}[a.cmd](a)
 
 
