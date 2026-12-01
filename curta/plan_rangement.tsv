@@ -19,6 +19,7 @@ etape	action	source	destination	note
 2	creer	.	$S/archives	archives
 2	deplacer	$H/mitoloop_v0	$H/projets/mitoloop	dépôt atrimbdx/mitoloop_v0
 2	deplacer	$H/reannot_git	$H/projets/reannot	dépôt atrimbdx/reannot (main)
+2	deplacer	$H/3DGenome	$H/projets/3DGenome	pipeline 3DGenome (chemins relatifs à la racine du dépôt ; data et out -> $S/3DGenome, inchangé) ; seulement sans job sv3d_* en cours ni en file ; puis bash slurm/check_envs.sh
 2	archiver	$H/reannot_ncrna	$S/archives/reannot_ncrna	branche claude/ncrna-effecteur terminée et poussée (vérifié par ranger.py)
 2	deplacer_lie	$H/projets/mitoloop/data/GRCh38.fa	$H/references/GRCh38.fa	génome de référence (utilisé par AG2 et mitoloop)
 2	deplacer_lie	$H/projets/mitoloop/data/GRCh38.fa.fai	$H/references/GRCh38.fa.fai	index samtools

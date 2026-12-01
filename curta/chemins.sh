@@ -21,6 +21,7 @@ export PROJETS=${PROJETS:-$_H/projets}
 export MITOLOOP=${MITOLOOP:-$(_premier "$_H/projets/mitoloop" "$_H/mitoloop_v0")}
 export REANNOT=${REANNOT:-$(_premier "$_H/projets/reannot" "$_H/reannot_git")}
 export ALBINISME=${ALBINISME:-$(_premier "$_H/projets/albinisme" "$_H/chic_albinisme")}
+export GENOME3D=${GENOME3D:-$(_premier "$_H/projets/3DGenome" "$_H/3DGenome")}
 export REFS=${REFS:-$_H/references}
 export ENVS=${ENVS:-$_H/envs}
 export MINIFORGE=${MINIFORGE:-$(_premier "$_H/envs/miniforge3" "$_H/chic_albinisme/opt/miniforge3")}

@@ -23,6 +23,7 @@ $H/
     mitoloop/        dépôt atrimbdx/mitoloop_v0 (régulation des gènes mito : Hi-C, rE2G, préprint)
     reannot/         dépôt atrimbdx/reannot, branche main (annotation des variants, campagne AG2)
     albinisme/       annotations du projet ; chic_bdx/ = dépôt atrimbdx/chic_bdx (pipeline CHi-C)
+    3DGenome/        pipeline 3DGenome (jobs sv3d_*) ; data et out sont des liens vers $S/3DGenome
   envs/
     miniforge3/      conda : mitodark, mitodark-r, chic, chic_tools, qc
     venv-ag2/        AlphaGenome (Python 3.12)
@@ -44,6 +45,7 @@ $S/
     nc_effecteur/                        chemin1_donnees, chemin1_paquet, chemin3_donnees,
                                          nc_sources, nc_bed, rfam
   albinisme/         fastq, zips, résultats, simpol (l'ancien chic_albinisme)
+  3DGenome/          data et out du pipeline 3DGenome
   references/
     conservation/    phyloP 241 mammifères, 100 vertébrés, 30 primates (UCSC)
     hg38_chic/       hg38, index bowtie2, digestion Arima
@@ -66,7 +68,7 @@ les scripts SLURM (`source curta/chemins.sh` depuis la racine du dépôt) :
 
 | variable | chemin |
 |---|---|
-| `MITOLOOP`, `REANNOT`, `ALBINISME` | `$H/projets/<projet>` |
+| `MITOLOOP`, `REANNOT`, `ALBINISME`, `GENOME3D` | `$H/projets/<projet>` (3DGenome : chemins relatifs à son dépôt, environnements par `slurm/env.sh`) |
 | `MINIFORGE`, `VENV_AG2` | `$H/envs/miniforge3`, `$H/envs/venv-ag2` |
 | `CLE_AG2` | `$H/cles/alphagenome_key.txt` |
 | `GENOME_FA`, `GTF` | `$H/references/GRCh38.fa`, `$H/references/gencode.gtf.gz` |
@@ -111,6 +113,11 @@ défaut, `--appliquer` pour exécuter ; journal `$H/.rangement_journal.tsv`) :
   environnements recréés (`reinstaller_conda.sh exporter`, `installer`, `verifier`, `venv`) ;
 - **étape 3**, une semaine plus tard, après vérification : anciens environnements supprimés,
   `chic_albinisme` devient `projets/albinisme` (clone de chic_bdx), liens de compatibilité retirés.
+
+Projet 3DGenome : ne rien déplacer de ce qu'il utilise pendant qu'un job `sv3d_*` tourne ou attend ;
+après un rangement, `bash slurm/check_envs.sh` (dans son dépôt) vérifie qu'il retrouve tout. Il cherche
+ses références, environnements et clé d'abord aux nouveaux emplacements, puis aux anciens, et
+`convention_ag2.tsv` d'abord dans `$S/reannot/resultats/ag2_v2/`.
 
 Décisions : AGmt (terminé) et PRODIAG archivés sur le scratch, leurs venv supprimés ;
 `reannot_ncrna` (branche terminée et poussée) archivé ; mitoshow (en suspens) reste dans
