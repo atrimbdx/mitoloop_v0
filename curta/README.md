@@ -17,3 +17,14 @@ Deux scripts, à lancer dans cet ordre, depuis n'importe quel dossier de Curta.
    seulement après relecture de l'archive. Les cibles des liens symboliques
    utilisés (par exemple `~/reannot_git/data`) sont gardées ; `~/reannot` et
    `~/reannot_git` ne sont jamais touchés. Liste à garder : `garder.exemple.tsv`.
+
+## Inventaire complet du home et du scratch
+
+`inventaire_complet.sh` : inventaire en **lecture seule** de tout le home et de
+tout le scratch (arbre des dossiers, gros fichiers, dépôts git et poids de ce
+qu'ils ignorent, environnements conda et venv, liens symboliques, volume du
+scratch menacé par la purge à 90 jours, scripts hors dépôts). À lancer en job ;
+`MASQUER` remplace par une empreinte les noms de fichiers des chemins qui
+contiennent des identifiants d'échantillons. Sortie : un tar.gz de quelques Mo,
+base du plan de rangement (références, environnements et scripts sur le home ;
+données produites et fichiers lourds sur le scratch).
