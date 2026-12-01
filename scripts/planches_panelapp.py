@@ -44,6 +44,7 @@ Usage (from the mitoloop_v0 folder)
 from __future__ import annotations
 
 import argparse
+import os
 import shutil
 import subprocess
 import sys
@@ -173,7 +174,7 @@ def main():
     p.add_argument("--elements-frac", default="0.8")
     p.add_argument("--ag2-dir", default="")
     p.add_argument("--eqtl", default="", help="fine-mapped eQTLs (eqtl_finemap.py extraire), drawn for the tissue")
-    p.add_argument("--reannot", default=str(Path.home() / "reannot_git"),
+    p.add_argument("--reannot", default=os.environ.get("REANNOT") or str(Path.home() / "reannot_git"),
                    help="reannot clone, for mcia/ag2_figure_locus.py")
     p.add_argument("--fenetre-max", type=int, default=1_000_000)
     p.add_argument("--dpi", type=int, default=150)

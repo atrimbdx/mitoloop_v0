@@ -1,9 +1,9 @@
 # Chemins et reglages de la campagne. A sourcer avant les sbatch.
 # Tout ce qui est propre a votre installation est ici, et nulle part ailleurs.
 
-PROJ=${PROJ:-/scratch/atrimouille/chic_albinisme}
+PROJ=${PROJ:-${SCR_ALBINISME:-/scratch/$USER/chic_albinisme}}
 SIMPOL=${SIMPOL:-$PROJ/simpol}
-PY=${PY:-/scratch/atrimouille/envs/polymere/bin/python}
+PY=${PY:-${SCR_ENVS:-/scratch/$USER/envs}/polymere/bin/python}
 
 LOCUS=${LOCUS:-tyrp1}
 GENOME=${GENOME:-$PROJ/reference/genome.fa}

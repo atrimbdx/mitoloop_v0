@@ -19,7 +19,7 @@
 # Environment variables
 #   TISSUS      tissues, space-separated (default "muscle cardiomyocyte")
 #   TRANCHES    shares per tissue (default 10); --array must be 0-(tissues x shares - 1)
-#   REANNOT     reannot clone (default ~/reannot_git)
+#   REANNOT     reannot clone (default: REANNOT of curta/chemins.sh)
 #   NIVEAUX     PanelApp levels (default 3)
 #
 # Usage
@@ -28,6 +28,8 @@
 #   python3 scripts/planches_panelapp.py --tissu muscle --out results/planches_panelapp/muscle --fusionner
 
 set -euo pipefail
+# chemins communs (curta/chemins.sh : architecture rangée, ou anciens emplacements)
+[ -f "${SLURM_SUBMIT_DIR:-.}/curta/chemins.sh" ] && source "${SLURM_SUBMIT_DIR:-.}/curta/chemins.sh"
 read -r -a TS <<< "${TISSUS:-muscle cardiomyocyte}"
 N=${TRANCHES:-10}
 I=${SLURM_ARRAY_TASK_ID:-0}

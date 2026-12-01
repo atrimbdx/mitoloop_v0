@@ -14,7 +14,7 @@ ICI="$(cd "$(dirname "$0")" && pwd)"
 mkdir -p "$D/hgnc" "$D/ref" "$D/mirbase" "$D/mitocarta" "$D/intronic" "$D/gtrnadb" "$D/gtex" "$P"
 FASTA="${FASTA:-$D/ref/Homo_sapiens_assembly38.fasta}"
 MITOCARTA_XLS="${MITOCARTA_XLS:-$D/mitocarta/Human.MitoCarta3.0.xls}"
-PANELAPP="${PANELAPP:-/scratch/$USER/MITODARK/data/panelapp_genes.txt}"
+PANELAPP="${PANELAPP:-${SCR_MITODARK:-/scratch/$USER/MITODARK}/data/panelapp_genes.txt}"
 GTEX_ATTR="${GTEX_ATTR:-$D/gtex/GTEx_Analysis_v8_Annotations_SampleAttributesDS.txt}"
 GTEX_GCT="${GTEX_GCT:-$D/gtex/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_tpm.gct.gz}"
 # télécharge seulement si le fichier est absent ou vide

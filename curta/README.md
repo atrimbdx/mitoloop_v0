@@ -28,3 +28,10 @@ scratch menacé par la purge à 90 jours, scripts hors dépôts). À lancer en j
 contiennent des identifiants d'échantillons. Sortie : un tar.gz de quelques Mo,
 base du plan de rangement (références, environnements et scripts sur le home ;
 données produites et fichiers lourds sur le scratch).
+
+## Architecture et rangement (décembre 2026)
+
+`ARCHITECTURE_CURTA.md` décrit l'organisation du home et du scratch pour tous les projets
+(à partager avec toute conversation qui travaille sur Curta). `chemins.sh` (copie identique dans
+reannot/curta/) donne les chemins aux scripts ; `plan_rangement.tsv` et `ranger.py` appliquent le
+rangement ; `reinstaller_conda.sh` recrée les environnements au nouvel emplacement.

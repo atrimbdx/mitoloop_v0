@@ -1,0 +1,72 @@
+# plan_rangement.tsv - rangement de Curta vers l'architecture de ARCHITECTURE_CURTA.md, appliqué par
+# ranger.py dans l'ordre des lignes d'une même étape. $H = /gpfs/home/$USER, $S = /scratch/$USER.
+# actions : creer, deplacer (lien de compatibilité, retiré à l'étape 3), deplacer_lie (lien
+# permanent : un script attend ce chemin), archiver (sans lien), copier, lien (crée ou remplace un lien), supprimer (seulement avec --supprimer),
+# reparer_liens (réécrit les liens qui visent un chemin déplacé), manuel (instructions affichées).
+# étape 1 : maintenant (quota du home) ; 2 : après la fin de la campagne AG2 ; 3 : une semaine plus
+# tard, après vérification (liens de compatibilité retirés, anciens environnements supprimés).
+etape	action	source	destination	note
+1	deplacer_lie	$H/reannot_git/results/ag2_v2	$S/reannot/resultats/ag2_v2	résultats bruts de la campagne AG2 (34 Go) ; seulement quand aucun job ag2 ne tourne (scontrol hold)
+2	creer	.	$H/projets	code des projets (dépôts git)
+2	creer	.	$H/envs	environnements
+2	creer	.	$H/outils	outils tiers (dépôts git)
+2	creer	.	$H/references	références légères
+2	creer	.	$H/archives	archives légères (référence ANR)
+2	creer	.	$H/cles	clés (droits 700)
+2	creer	.	$S/mitoloop	données et résultats lourds de mitoloop
+2	creer	.	$S/reannot/nc_effecteur	données du chantier non codant effecteur
+2	creer	.	$S/references	références lourdes (reconstructibles)
+2	creer	.	$S/archives	archives
+2	deplacer	$H/mitoloop_v0	$H/projets/mitoloop	dépôt atrimbdx/mitoloop_v0
+2	deplacer	$H/reannot_git	$H/projets/reannot	dépôt atrimbdx/reannot (main)
+2	archiver	$H/reannot_ncrna	$S/archives/reannot_ncrna	branche claude/ncrna-effecteur terminée et poussée (vérifié par ranger.py)
+2	deplacer_lie	$H/projets/mitoloop/data/GRCh38.fa	$H/references/GRCh38.fa	génome de référence (utilisé par AG2 et mitoloop)
+2	deplacer_lie	$H/projets/mitoloop/data/GRCh38.fa.fai	$H/references/GRCh38.fa.fai	index samtools
+2	deplacer_lie	$H/projets/mitoloop/data/gencode.gtf.gz	$H/references/gencode.gtf.gz	annotation GENCODE du projet
+2	deplacer	$H/Human.MitoCarta3.0.xls	$H/references/Human.MitoCarta3.0.xls	MitoCarta3.0
+2	copier	$S/home_archives/mitoshow/data/go-basic.obo	$H/references/go-basic.obo	ontologie GO (lien cassé de mitoloop/data)
+2	copier	$S/home_archives/mitoshow/data/goa_human.gaf.gz	$H/references/goa_human.gaf.gz	annotations GO (lien cassé de mitoloop/data)
+2	lien	$H/references/go-basic.obo	$H/projets/mitoloop/data/go-basic.obo	répare le lien vers mitoshow/data
+2	lien	$H/references/goa_human.gaf.gz	$H/projets/mitoloop/data/goa_human.gaf.gz	répare le lien vers mitoshow/data
+2	lien	$H/references/Human.MitoCarta3.0.xls	$H/projets/mitoloop/data/Human.MitoCarta3.0.xls	répare le lien vers mitoshow/data
+2	deplacer	$S/conservation	$S/references/conservation	phyloP 100 vertébrés et 30 primates (UCSC, retéléchargeables)
+2	deplacer_lie	$H/projets/mitoloop/data/promoters_exp/cactus241way.phyloP.bw	$S/references/conservation/cactus241way.phyloP.bw	phyloP 241 mammifères (9 Go, UCSC)
+2	deplacer_lie	$H/chic_albinisme/ref	$S/references/hg38_chic	hg38, index bowtie2, digestion Arima (reconstructibles)
+2	deplacer_lie	$H/chic_albinisme/opt/Arima-CHiC	$H/outils/Arima-CHiC	outil tiers (git)
+2	deplacer_lie	$H/chic_albinisme/opt/chicdiff	$H/outils/chicdiff	outil tiers (git)
+2	manuel	$H/chic_albinisme/opt/miniforge3	$H/envs/miniforge3	bash curta/reinstaller_conda.sh exporter, puis installer, puis verifier (avant la suite)
+2	manuel	$H/venv-ag2	$H/envs/venv-ag2	bash curta/reinstaller_conda.sh venv (recrée le venv d'AlphaGenome depuis son pip freeze)
+2	archiver	$H/AGmt	$S/archives/AGmt	projet terminé (le code reste sur GitHub)
+2	deplacer	$H/mitoloop_archives	$H/archives/mitoloop_archives	référence ANR (lecture seule)
+2	deplacer	$H/alphagenome_key.txt	$H/cles/alphagenome_key.txt	clé AlphaGenome (jamais affichée)
+2	archiver	$H/MitoLoop_final.pdf	$H/archives/MitoLoop_final.pdf	texte ANR
+2	archiver	$H/ism_resume_muscle_coeur.tsv.gz	$S/archives/divers/ism_resume_muscle_coeur.tsv.gz	ancien résumé
+2	archiver	$H/fichiers_encode.tsv	$S/archives/divers/fichiers_encode.tsv	ancienne liste
+2	archiver	$H/garder_curta.tsv	$S/archives/divers/garder_curta.tsv	ancien rangement
+2	archiver	$H/inventaire_curta.sh	$S/archives/divers/inventaire_curta.sh	ancien inventaire
+2	archiver	$H/inventaire_20261112_1621	$S/archives/divers/inventaire_20261112_1621	ancien inventaire
+2	archiver	$H/mitodark_setup.log	$S/archives/divers/mitodark_setup.log	journal
+2	archiver	$H/paquet.log	$S/archives/divers/paquet.log	journal
+2	deplacer	$S/MITODARK	$S/mitoloop/mitodark	Hi-C, rE2G, boucles (référence ANR comprise)
+2	deplacer	$S/mitoloop_lignees	$S/mitoloop/lignees	GM12878, IMR-90
+2	deplacer	$S/eqtl_finemap	$S/mitoloop/eqtl_finemap	credible sets SuSiE (eQTL Catalogue)
+2	deplacer	$S/enhancers_exoniques	$S/mitoloop/enhancers_exoniques	Mouren et al. 2026 (Zenodo)
+2	archiver	$S/mitoloop_v0	$S/archives/mitoloop_v0_scratch_2026-10	ancien clone (octobre)
+2	deplacer	$S/chemin1_donnees	$S/reannot/nc_effecteur/chemin1_donnees	non codant effecteur
+2	deplacer	$S/chemin1_paquet	$S/reannot/nc_effecteur/chemin1_paquet	non codant effecteur
+2	deplacer	$S/chemin3_donnees	$S/reannot/nc_effecteur/chemin3_donnees	non codant effecteur
+2	deplacer	$S/nc_sources	$S/reannot/nc_effecteur/nc_sources	non codant effecteur
+2	deplacer	$S/nc_bed	$S/reannot/nc_effecteur/nc_bed	non codant effecteur
+2	deplacer	$S/rfam	$S/reannot/nc_effecteur/rfam	Rfam (cmscan)
+2	deplacer	$S/chic_albinisme	$S/albinisme	données et résultats de l'albinisme (archive_chic_albinisme.z* : non touchés)
+2	deplacer	$S/script_zip.sh	$S/albinisme/script_zip.sh	script de l'archive
+2	archiver	$S/home_archives	$S/archives/home_archives	mitoshow, ancienne archive mitoloop
+2	archiver	$S/PRODIAG	$S/archives/PRODIAG	projet hors périmètre
+2	reparer_liens	.	.	liens qui visent un chemin déplacé, réécrits vers la destination
+3	supprimer	$S/archives/PRODIAG/venv	.	venv (torch), recréable
+3	supprimer	$H/venvs	.	venv d'AGmt
+3	supprimer	$H/chic_albinisme/opt/miniforge3	.	ancienne installation conda, après vérification de $H/envs/miniforge3
+3	supprimer	$H/venv-ag2	.	ancien venv, après vérification de $H/envs/venv-ag2
+3	deplacer	$H/chic_albinisme	$H/projets/albinisme	annotations ; le dépôt atrimbdx/chic_bdx y est cloné (manuel ci-dessous)
+3	manuel	https://github.com/atrimbdx/chic_bdx	$H/projets/albinisme/chic_bdx	git clone https://github.com/atrimbdx/chic_bdx $H/projets/albinisme/chic_bdx
+3	retirer_liens	.	.	liens de compatibilité laissés aux anciens emplacements (journal de ranger.py)
